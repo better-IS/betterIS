@@ -1,0 +1,31 @@
+# A tag v<version> makes a release with the package. The robot of GitHub publishes it, after all tests have passed.
+name: Release
+on:
+  push:
+    tags: ['v*']
+permissions:
+  contents: read
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions:
+      contents: write
+    env:
+      TZ: Europe/Prague
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - run: sudo sysctl -w kernel.apparmor_restrict_unprivileged_userns=0
+      - name: The tag says the version of the manifest
+        run: test "$GITHUB_REF_NAME" = "v$(python3 -c "import json; print(json.load(open('manifest.json'))['version'])")"
+      - run: python3 test/run.py
+      - run: python3 tools/pack.py
+      - name: Publish
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          name=$(python3 -c "import json; print(json.load(open('manifest.json'))['version_name'])")
+          case "$name" in *rc*) early=--prerelease;; *) early=;; esac
+          gh release create "$GITHUB_REF_NAME" dist/*.zip --verify-tag --title "betterIS $name" --notes-file NOVINKY.md $early

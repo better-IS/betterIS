@@ -1,0 +1,25 @@
+# All tests on every push: the test pages and the real extension, in the Chrome of the machine.
+# They run against a made-up IS, so no account and no secret is needed.
+name: Testy
+on:
+  push:
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  testy:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      TZ: Europe/Prague
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      # Ubuntu forbids what the sandbox of Chrome needs; allowed here, so that Chrome runs as it does for people
+      - run: sudo sysctl -w kernel.apparmor_restrict_unprivileged_userns=0
+      - run: google-chrome --version && python3 --version
+      - run: python3 test/run.py

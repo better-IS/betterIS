@@ -10,7 +10,7 @@ export const missing=w=>[...new Set(w.map(x=>txt('warn.'+x.split(' ')[0]).toLowe
 export const stale=()=>state.offline==='login'?banner(txt('load.noLogin'),stamp(state.data.at)+txt('load.noNewer'),
 html`<a class="btn" target="_blank" rel="noopener" href="${AUTH}">${txt('load.signIn')}</a>`):state.offline?note(txt('load.offline')+stamp(state.data.at)+'.',retry()):state.data.warnings&&state.data.warnings.length?note((missing(state.data.warnings).length>3?txt('load.badIS'):txt('load.partial')+kinds(state.data.warnings)+'.')+' '+(state.data.kept&&state.data.kept.length?txt('load.lastState'):txt('load.maybeMissing')),retry()):'';
 // read from the manifest, so it cannot disagree with what the browser has loaded
-export const VERSION=window.chrome?.runtime?.getManifest?.().version||'',BUILD='0.99.12';
+export const VERSION=window.chrome?.runtime?.getManifest?.().version||'',BUILD='1.0.0';
 // the files are read fresh, the manifest only when the extension is reloaded: say so when they differ
 export const extNote=(v=VERSION)=>v&&v!==BUILD?note(`${txt('ext.version')}${v}${txt('ext.new')}${BUILD}.`,html`<button data-reload="1">${txt('ext.reload')}</button>`,'info',I.sync,txt('ext.title')):'';
 // a page with nothing to show yet: a picture, what is going on, and the one thing to do

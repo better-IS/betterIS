@@ -1,18 +1,15 @@
-# betterIS 1.0 rc-12
+První veřejná verze. Neoficiální studentský projekt, s univerzitou nijak spojený.
 
-Předběžná verze k vyzkoušení. Neoficiální projekt, s univerzitou nijak spojený.
+**Co umí**
+- Přehled: nejbližší zkouška nebo odevzdání, dnešní výuka a nové soubory na jednom místě.
+- Termíny s přihlášením a odhlášením, rozvrh, body, známky a docházka.
+- Online testy, odevzdávárna a studijní plán všech semestrů.
+- Prohlížeč PDF, Wordu, PowerPointu a Excelu s hledáním a vlastními poznámkami.
+- Jídelníček menz a zůstatek na kartě, když si je zapneš.
 
-**Nové**
-- Odevzdávárna: co odevzdat a do kdy, co je hotové a co je vložené, ale nepotvrzené (Testy → Odevzdávárna).
-- Studijní plán: všechny semestry, kredity a sylaby (Předměty → Celé studium).
-- Online testy jdou obnovit samostatně, takže se test z přednášky ukáže hned.
-- Dlaždice na Přehledu se přizpůsobí pořadí, které si zvolíš.
+**Jak ho nainstalovat**
+1. Dole stáhni soubor `betterIS-1.0.0.zip` a rozbal ho do složky, kterou nesmažeš.
+2. V Chromu, Edgi nebo Bravu otevři `chrome://extensions` a zapni *Režim pro vývojáře*.
+3. Klikni na *Načíst rozbalené* a vyber tu složku.
 
-**Opravené**
-- Bezpečnost prohlížeče Wordu, PowerPointu a Excelu.
-- Procenta u testů se strháváním bodů odpovídají IS.
-
-**Instalace**
-1. Stáhni `betterIS-<verze>.zip` a rozbal ho do složky, kterou nesmažeš.
-2. V `chrome://extensions` zapni režim pro vývojáře.
-3. Klikni na „Načíst rozbalené“ a vyber tu složku.
+Podrobný návod je v [README](https://github.com/better-IS/betterIS#jak-ho-nainstalovat). Když něco nefunguje, napiš do [Issues](https://github.com/better-IS/betterIS/issues).

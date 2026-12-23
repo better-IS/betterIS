@@ -1,8 +1,8 @@
 {
   "manifest_version": 3,
   "name": "betterIS",
-  "version": "0.99.12",
-  "version_name": "1.0 rc-12",
+  "version": "1.0.0",
+  "version_name": "1.0",
   "description": "Přehlednější IS MENDELU. Čte tvoje data a po potvrzení tě přihlásí nebo odhlásí z termínu.",
   "action": {
     "default_title": "Otevřít betterIS",

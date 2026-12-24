@@ -8,8 +8,8 @@ První veřejná verze. Neoficiální studentský projekt, s univerzitou nijak s
 - Jídelníček menz a zůstatek na kartě, když si je zapneš.
 
 **Jak ho nainstalovat**
-1. Dole stáhni soubor `betterIS-1.0.0.zip` a rozbal ho do složky, kterou nesmažeš.
-2. V Chromu, Edgi nebo Bravu otevři `chrome://extensions` a zapni *Režim pro vývojáře*.
-3. Klikni na *Načíst rozbalené* a vyber tu složku.
+Nejjednodušší je [Chrome Web Store](https://chromewebstore.google.com/detail/betteris/nhabdbbcopobgcochfpdobknfhmoekkh): klikni na *Přidat do Chromu* a máš hotovo.
+
+Bez obchodu: dole stáhni `betterIS-1.0.0.zip`, rozbal ho, na `chrome://extensions` zapni *Režim pro vývojáře*, klikni na *Načíst rozbalené* a vyber tu složku.
 
 Podrobný návod je v [README](https://github.com/better-IS/betterIS#jak-ho-nainstalovat). Když něco nefunguje, napiš do [Issues](https://github.com/better-IS/betterIS/issues).

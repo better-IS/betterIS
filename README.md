@@ -25,18 +25,32 @@
 
 ## Jak ho nainstalovat
 
-Potřebuješ počítač a prohlížeč **Chrome, Edge nebo Brave**. Na mobilu, ve Firefoxu ani v Safari nefunguje. Zabere to asi dvě minuty.
+Potřebuješ počítač a prohlížeč **Chrome, Edge, Brave** nebo jiný postavený na Chromu. Na mobilu, ve Firefoxu ani v Safari zatím nefunguje.
+
+1. **Otevři [betterIS v Chrome Web Store](https://chromewebstore.google.com/detail/betteris/nhabdbbcopobgcochfpdobknfhmoekkh)** a klikni na *Přidat do Chromu*.
+2. **Přihlas se do [IS](https://is.mendelu.cz/auth/)** jako vždycky.
+3. **Klikni na ikonu betterIS.** Najdeš ji pod dílkem skládačky vedle adresního řádku, můžeš si ji tam připnout.
+
+Nové verze se nainstalují samy.
+
+**Odebrání:** klikni na ikonu betterIS pravým tlačítkem a zvol *Odebrat*. Smaže se i všechno, co si uložil, včetně poznámek.
+
+<details>
+<summary><b>Ruční instalace bez obchodu</b></summary>
+
+Hodí se, když chceš starší verzi nebo si betterIS upravuješ. Většina lidí ji nepotřebuje.
 
 1. **Stáhni betterIS.** Otevři [stránku s verzemi](https://github.com/better-IS/betterIS/releases) a u té nejnovější klikni na soubor, který se jmenuje `betterIS-` a číslo verze.
 2. **Rozbal ho.** Na stažený soubor dvakrát klikni (na Macu), nebo na něj klikni pravým tlačítkem a zvol *Extrahovat vše* (ve Windows). Složku dej někam, kde zůstane, třeba do Dokumentů. **Nemaž ji,** betterIS z ní běží.
 3. **Otevři stránku s rozšířeními.** Do adresního řádku napiš `chrome://extensions` a potvrď.
-4. **Zapni *Režim pro vývojáře*.** Je to přepínač na téhle stránce, v Chromu vpravo nahoře. Zní to hrozivě, ale jen dovolí přidat rozšíření, které není z obchodu.
+4. **Zapni *Režim pro vývojáře*.** Je to přepínač na téhle stránce, v Chromu vpravo nahoře.
 5. **Klikni na *Načíst rozbalené*** a vyber rozbalenou složku.
-6. **Přihlas se do [IS](https://is.mendelu.cz/auth/)** jako vždycky a klikni na ikonu betterIS. Najdeš ji pod dílkem skládačky vedle adresního řádku, můžeš si ji tam připnout.
 
 **Nová verze:** stáhni ji, soubory v té samé složce nahraď novými a na stránce s rozšířeními klikni u betterIS na šipku pro obnovení. Poznámky ti zůstanou.
 
-**Odebrání:** na stránce s rozšířeními klikni u betterIS na *Odebrat*. Smaže se i všechno, co si uložil, včetně poznámek.
+**Přechod na verzi z obchodu:** ta začíná prázdná, poznámky z ruční instalace se do ní nepřenesou. Ruční verzi potom vypni, ať nemáš betterIS dvakrát.
+
+</details>
 
 ## Co dělá s tvými daty
 
